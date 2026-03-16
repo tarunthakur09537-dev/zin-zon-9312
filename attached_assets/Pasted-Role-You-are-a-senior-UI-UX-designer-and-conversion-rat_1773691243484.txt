@@ -1,0 +1,243 @@
+Role: You are a senior UI/UX designer and conversion rate optimization expert with 15+ years experience building high-converting direct response landing pages for health products.
+
+Objective:
+Build an ultra-high-converting landing page for an Ayurvedic pain relief oil called "Zin Zon Oil". The goal is to maximize conversions from paid ads traffic (Facebook, Google Ads).
+
+Technology Requirements:
+- Use React.js
+- Use TailwindCSS for styling
+- Smooth animations using Framer Motion
+- Mobile-first responsive design
+- Fast loading (optimized images, lazy loading)
+- Clean modern component structure
+
+Design Psychology:
+Follow proven conversion psychology used by brands like Volini, Moov, and Vicks.
+
+Color System:
+- 60% White
+- 30% Herbal Green (#1f7a4c)
+- 10% Energy Orange/Red (#ff6b35)
+
+UI Rules:
+- Follow Golden Ratio spacing
+- Follow 90-30-10 visual hierarchy
+- Large readable typography
+- Big CTA buttons
+- High contrast
+
+Landing Page Structure:
+
+1. HERO SECTION (above the fold)
+Goal: Instantly show pain → relief
+
+Elements:
+- Split visual (Before / After)
+- Headline:
+  "Fast Relief From Joint & Muscle Pain"
+- Subheadline:
+  "Ayurvedic herbal oil that targets pain at the root within minutes"
+- CTA buttons:
+  "Order Now"
+  "Get Relief Today"
+- Secondary CTA: WhatsApp Order
+- Trust badges: Ayurvedic | Chemical Free | COD Available
+
+Visual concept:
+Left side: person holding knee in pain
+Right side: person relaxed after applying oil
+
+Add subtle animation for attention.
+
+------------------------------------------------
+
+2. PAIN PROBLEM SECTION
+
+Headline:
+"Daily Pain That Stops Your Life?"
+
+Show pain scenarios with icons:
+
+- Knee pain while walking
+- Back pain after work
+- Shoulder stiffness in morning
+- Muscle pain after gym
+- Arthritis stiffness
+
+Then strong statement:
+
+"Zin Zon Oil penetrates deep into muscles and provides natural pain relief."
+
+------------------------------------------------
+
+3. HOW IT WORKS SECTION
+
+Use a 3 step animated diagram.
+
+Step 1: Apply
+Step 2: Deep Absorption
+Step 3: Instant Relief
+
+Explain visually:
+
+- Improves blood circulation
+- Reduces inflammation
+- Relaxes stiff muscles
+
+------------------------------------------------
+
+4. INGREDIENTS SECTION (Trust Builder)
+
+Show ingredient cards with icons and hover animations.
+
+Ingredients:
+
+- Mahanarayan Oil
+- Eucalyptus Oil
+- Camphor
+- Wintergreen Oil
+- Ayurvedic Herbal Extracts
+
+Explain that the formula is natural and Ayurvedic based.
+
+------------------------------------------------
+
+5. DEMONSTRATION SECTION
+
+Add a responsive video section showing:
+
+- Person applying oil
+- Gentle massage
+- Relaxed movement after use
+
+Add caption:
+
+"Feel the relief within minutes"
+
+------------------------------------------------
+
+6. SOCIAL PROOF SECTION
+
+Create a review grid with profile images.
+
+Show 10+ reviews.
+
+Example:
+
+⭐⭐⭐⭐⭐
+"Pain reduced in 10 minutes"
+— Rajesh, Delhi
+
+⭐⭐⭐⭐⭐
+"Works better than many pain balms"
+— Anita, Mumbai
+
+Add star rating summary:
+4.8 / 5 based on 2000+ users
+
+------------------------------------------------
+
+7. USE CASES SECTION
+
+Show icons for:
+
+- Knee pain
+- Back pain
+- Muscle soreness
+- Arthritis stiffness
+- Sports injuries
+
+------------------------------------------------
+
+8. TRUST SIGNALS
+
+Show trust badges:
+
+✔ Ayurvedic Formula  
+✔ Chemical Free  
+✔ Safe For Daily Use  
+✔ 10,000+ Happy Customers  
+✔ Cash On Delivery Available  
+
+------------------------------------------------
+
+9. OFFER SECTION (High urgency)
+
+Design a highlighted offer card.
+
+Example:
+
+LIMITED OFFER
+
+Buy 2 Get 1 Free
+
+Free Delivery Today
+
+Add countdown timer.
+
+Large CTA:
+"Order Now"
+
+------------------------------------------------
+
+10. FAQ SECTION
+
+Accordion style.
+
+Questions:
+
+- How fast does Zin Zon Oil work?
+- Is it safe for elderly people?
+- Are there any side effects?
+- How often should it be applied?
+- Is Cash On Delivery available?
+
+------------------------------------------------
+
+11. FINAL CTA SECTION
+
+Headline:
+
+"Relieve Your Pain Today"
+
+Subtext:
+"Thousands already trust Zin Zon Oil"
+
+Big button:
+
+ORDER NOW
+
+------------------------------------------------
+
+Conversion Features To Include:
+
+- Sticky order button on mobile
+- WhatsApp floating button
+- COD badge near CTA
+- Delivery timeline indicator
+- Exit intent popup
+- Smooth scroll animations
+- Product image zoom
+- Mobile optimized order section
+
+------------------------------------------------
+
+Performance Requirements:
+
+- Page speed under 2 seconds
+- Optimized images
+- SEO meta tags
+- Structured clean components
+
+------------------------------------------------
+
+Output Requirements:
+
+Generate:
+1. Complete React landing page code
+2. Component based structure
+3. Tailwind styles
+4. Animation implementation
+5. Fully responsive design
+
+The design must look like a premium health brand landing page and feel highly trustworthy, modern, and optimized for paid traffic conversion.

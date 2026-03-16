@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Zinzon Pain Relief Oil"
+version = "1.0.0"
+id = "artifacts/zinzon-landing"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 22532
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/zinzon-landing run dev"
+
+[services.env]
+PORT = "22532"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/zinzon-landing", "run", "build"]
+publicDir = "artifacts/zinzon-landing/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
