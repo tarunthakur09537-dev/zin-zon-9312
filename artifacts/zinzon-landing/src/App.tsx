@@ -1,12 +1,12 @@
-import HeroSection from "@/components/HeroSection";
-import PainSection from "@/components/PainSection";
-import HowItWorksSection from "@/components/HowItWorksSection";
-import IngredientsSection from "@/components/IngredientsSection";
-import ReviewsSection from "@/components/ReviewsSection";
-import TrustSection from "@/components/TrustSection";
-import OfferSection from "@/components/OfferSection";
-import FAQSection from "@/components/FAQSection";
-import FinalCTASection from "@/components/FinalCTASection";
+import HeroSection from "@/sections/HeroSection";
+import PainSection from "@/sections/PainSection";
+import HowItWorksSection from "@/sections/HowItWorksSection";
+import IngredientsSection from "@/sections/IngredientsSection";
+import ReviewsSection from "@/sections/ReviewsSection";
+import TrustSection from "@/sections/TrustSection";
+import OfferSection from "@/sections/OfferSection";
+import FAQSection from "@/sections/FAQSection";
+import FinalCTASection from "@/sections/FinalCTASection";
 import FloatingButtons from "@/components/FloatingButtons";
 
 function Navbar() {
@@ -21,7 +21,7 @@ function Navbar() {
           <span className="text-green-300 text-xs border border-green-500/30 rounded-full px-2 py-0.5 ml-1">Pain Relief Oil</span>
         </div>
         <a
-          href="#offer"
+          href="https://www.sanjeevnionlineshop.com/checkout/onepage"
           className="hidden sm:inline-flex items-center gap-2 bg-[#ff6b35] hover:bg-[#e55a28] text-white font-bold text-sm px-5 py-2.5 rounded-xl transition-colors"
         >
           🛒 Order Now — COD
@@ -46,7 +46,7 @@ function Footer() {
           <div className="flex gap-4 text-sm">
             <a href="#" className="hover:text-white transition-colors">Privacy</a>
             <a href="#" className="hover:text-white transition-colors">Terms</a>
-            <a href="https://wa.me/919999999999" target="_blank" className="hover:text-white transition-colors">Contact</a>
+            <a href="https://wa.me/918853515351" target="_blank" className="hover:text-white transition-colors">Contact</a>
           </div>
         </div>
         <p className="text-xs text-gray-500 text-center mt-6">

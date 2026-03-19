@@ -12,7 +12,7 @@ export default function FloatingButtons() {
   return (
     <>
       <motion.a
-        href="https://wa.me/919999999999?text=Hi, I want to order Zinzon Pain Relief Oil"
+        href="https://wa.me/918853515351?text=Hi, I want to order Zinzon Pain Relief Oil"
         target="_blank"
         initial={{ opacity: 0, scale: 0 }}
         animate={show ? { opacity: 1, scale: 1 } : {}}
@@ -28,7 +28,7 @@ export default function FloatingButtons() {
       </motion.a>
 
       <motion.a
-        href="#offer"
+        href="https://www.sanjeevnionlineshop.com/checkout/onepage"
         initial={{ y: 100 }}
         animate={show ? { y: 0 } : {}}
         whileHover={{ scale: 1.02 }}

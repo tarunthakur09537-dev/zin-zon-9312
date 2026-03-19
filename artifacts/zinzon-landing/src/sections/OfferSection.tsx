@@ -102,8 +102,7 @@ export default function OfferSection() {
           </div>
 
           <motion.a
-            href="https://wa.me/919999999999?text=Hi, I want to place an order for Zinzon Pain Relief Oil - Buy 2 Get 1 Free offer"
-            target="_blank"
+            href="https://www.sanjeevnionlineshop.com/checkout/onepage"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.97 }}
             className="pulse-glow inline-flex items-center gap-3 bg-[#ff6b35] hover:bg-[#e55a28] text-white font-extrabold text-xl px-12 py-5 rounded-2xl shadow-2xl transition-colors"
